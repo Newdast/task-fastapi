@@ -1,0 +1,14 @@
+# Levantar todo
+docker-compose up -d
+
+# Ver logs
+docker-compose logs -f
+
+# Reconstruir después de cambios
+docker-compose up -d --build
+
+# Bajar todo
+docker-compose down
+
+# Bajar y eliminar volúmenes
+docker-compose down -v
