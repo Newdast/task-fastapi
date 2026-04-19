@@ -26,5 +26,5 @@ Una API básica de tareas donde puedes crear, ver, editar y borrar tareas. Inclu
 Clona el repo:
 
 ```bash
-git clone https://github.com/tuusuario/task-api.git
+git clone https://github.com/Newdast/task-fastapi.git
 cd task-api
